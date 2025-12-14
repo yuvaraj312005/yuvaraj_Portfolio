@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yuvaraj V — Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills, and contact information." />
+<link rel="icon" href="./icon.jfif" >
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="#home">Yuvaraj V</a>
+
+      <nav class="main-nav" id="main-nav">
+        <a href="#about">About</a>
+         <a href="#resume">Resume</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Hi <br>I'm <span class="accent">yuvaraj V</span></h1>
+          <p class="lead">Front-end developer . I build responsive websites and delightful UI experiences.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects">See projects</a>
+            <a class="btn btn-outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-photo" aria-hidden="true">
+          <div class="photo-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About Me</h2>
+      <p>I’m a passionate Web Developer skilled in building responsive, user-friendly websites using modern frontend technologies. I specialize in creating clean UI designs, interactive layouts, and fast-loading web applications. I enjoy solving real-world problems through code and continuously improving my skills in HTML, CSS, JavaScript, and React.<br>
+      I’m always eager to learn new tools, explore creative ideas, and build digital experiences that look great and perform even better. My goal is to become a full-stack developer and work on impactful projects that help users and businesses grow</p>
+      <div class="about-grid">
+        <div>
+          <h3>Experience</h3>
+          <p>I am a fresher web developer learning HTML, CSS, and JavaScript, and I enjoy building clean, responsive, and user-friendly websites</p>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <p>Bachelor's in Computer Science and Engineering.</p>
+        </div>
+        <div>
+          <h3>Interests</h3>
+          <p>web develpment, performance, accessibility, and learning new web tech.</p>
+        </div>
+      </div>
+    </section> 
+      
+    <section id="resume" class="resume">
+  <div class="container center">
+    <h2>My Resume</h2>
+    <p class="muted">View or download my resume</p>
+
+    <div class="resume-card">
+      <div class="resume-icon">📄</div>
+
+      <div class="resume-actions">
+      <a href="./yuvarajresume.pdf" target="_blank" class="resume-btn view">
+  View Resume
+</a>
+
+       <a href="./yuvarajresume.pdf" download class="resume-btn download">
+  Download Resume
+</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <p class="muted">A few projects I've worked on. Click view to open the live demo or code.</p>
+
+      <div class="projects-grid">
+        <!-- Project card (copy for more projects) -->
+        <article class="card">
+          <div class="card-media1"></div>
+          <div class="card-body">
+            <h3>food shop</h3>
+            <p>A responsive food shop website showcasing menus, ordering features, and a smooth user experience for customers</p>
+            <div class="card-actions">
+              <a class="btn-sm" href="https://yuvaraj312005.github.io/Flavorful-Fiesta/" target="_blank" rel="noopener">Live</a>
+              <a class="btn-sm btn-outline" href="https://github.com/yuvaraj312005/Flavorful-Fiesta.git" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media2"></div>
+          <div class="card-body">
+            <h3>fruit shop</h3>
+            <p>A clean and responsive fruit shop website offering easy navigation, product display, and a smooth user experience.</p>
+            <div class="card-actions">
+              <a class="btn-sm" href="https://yuvaraj312005.github.io/Nature-s-Bounty/">Live</a>
+              <a class="btn-sm btn-outline" href="https://github.com/yuvaraj312005/Nature-s-Bounty.git">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media3"></div>
+          <div class="card-body">
+            <h3> quiz game</h3>
+            <p>A simple quiz game featuring timed questions, score tracking, and interactive UI for fun learning experiences.</p>
+            <div class="card-actions">
+              <a class="btn-sm" href="https://yuvaraj312005.github.io/quiz-game/">Live</a>
+              <a class="btn-sm btn-outline" href="https://github.com/yuvaraj312005/quiz-game.git">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills" class="container skills">
+      <h2>Skills</h2>
+      <div class="skill-list">
+        <div class="skill">HTML — <span class="skill-level">Advanced</span></div>
+        <div class="skill">CSS — <span class="skill-level">Advanced</span></div>
+        <div class="skill">JavaScript — <span class="skill-level">Intermediate</span></div>
+        <div class="skill">React — <span class="skill-level">Beginner</span></div>
+        <div class="skill">Git — <span class="skill-level">Intermediate</span></div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p class="muted">Want to work together or ask a question? Send me a message.</p>
+
+      <form id="contact-form" class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-row form-actions">
+          <button class="btn" type="submit">Send message</button>
+        </div>
+        <p id="form-response" class="muted" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-other">
+        <p><i class="fa-solid fa-envelope"></i>Email: <a href="mailto:yuvaraj032005@gmail.com">yuvaraj032005@gmail.com</a></p>
+        <p><i class="fa-brands fa-linkedin"></i>LinkedIn: <a href="https://www.linkedin.com/in/yuvaraj-v-777888261/" target="_blank">yuvaraj/linkedin<a></p>
+        <p><i class="fa-brands fa-github"></i>GitHub: <a href="https://github.com/yuvaraj312005" target="_blank">yuvaraj032005/GitHub</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Yuvaraj — Built with 2025 </p>
+    </div>
+  </footer>
+
+  <!-- Link to external JS (script.js) -->
+  <script src="script.js"></script>
+</body>
+</html>
